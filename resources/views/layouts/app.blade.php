@@ -5,7 +5,7 @@
     <title>Chaleur & Confort</title>
     <meta name="description" content="Bois de chauffage et vêtements chauds">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
+    <link rel="shortcut icon" href="{{ '\images\logo.jpg' }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-[#f5efe6] text-gray-800">
