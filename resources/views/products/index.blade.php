@@ -5,13 +5,9 @@
     Nos Produits
 </h1>
  <div class="grid">
-{{-- @foreach($products as $category => $items) --}}
 
+    @include('products.partials.card', ['product' => $products])
 
-        {{-- @foreach($items as $product) --}}
-            @include('products.partials.card', ['product' => $products])
-        {{-- @endforeach --}}
-{{-- @endforeach --}}
-    </div>
+</div>
 
 @endsection
